@@ -166,3 +166,5 @@ Tags, pinned folders, tag names and per-folder view choices are stored in `%APPD
 - There's no separate "This PC" page. The Locations section in the sidebar lists your drives.
 - Undo doesn't cover permanent deletes, or copies made with "Keep both", because their new names aren't known.
 - Dark right-click menus rely on an undocumented Windows function. If a future Windows removes it, the menus fall back to light.
+
+# File-Explorer
